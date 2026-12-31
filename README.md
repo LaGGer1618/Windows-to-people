@@ -6,6 +6,7 @@
 [![ISO Size](https://img.shields.io/badge/ISO-6.36%20%D0%93%D0%91-238636?style=for-the-badge)](https://github.com/LaGGer1618/Windows-to-people/releases/latest)
 [![Boot](https://img.shields.io/badge/Boot-UEFI%20%2B%20Legacy%20BIOS-6f42c1?style=for-the-badge)](#запись-на-флешку-и-проверка-целостности)
 [![USB](https://img.shields.io/badge/Rufus%20%2F%20Ventoy-USB%20Only-d97706?style=for-the-badge)](#запись-на-флешку-и-проверка-целостности)
+[![Telegram](https://img.shields.io/badge/Telegram-%40budni__goresborshika-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/budni_goresborshika)
 
 Чистая, лёгкая и отзывчивая сборка **Windows 11 Pro 26H2 (`Build 26300.9974`, x64, `ru-RU`)** для чистой установки с флешки: свежие WHQL-драйверы прямо из коробки, отсутствие телеметрии, ИИ-мусора и рекламы, при сохранении Microsoft Store, Xbox / Game Bar и стандартных утилит.
 
@@ -15,9 +16,10 @@
 
 ## Скачать образ
 
-> **Актуальный релиз:** [Последний релиз — Windows 11 Pro 26H2 Dec v4](https://github.com/LaGGer1618/Windows-to-people/releases/latest)
->
-> Поскольку цельный ISO-образ занимает **6.36 ГБ** (выше лимита 2 ГБ на один файл в GitHub Releases), ссылка на прямое скачивание с внешнего облачного хранилища публикуется на странице релиза. Рядом в релизе доступен файл контрольной суммы `SHA256SUMS.txt`.
+- **Прямое скачивание (Google Диск, `6.36 ГБ`):** [Открыть папку с Windows 11 Pro 26H2 Dec v4.iso](https://drive.google.com/drive/folders/1WGB2bLCHH_IO7CCbGDLqJCKX3-AOo2h1?usp=sharing)
+- **Релиз на GitHub и контрольные суммы (`SHA256SUMS.txt`):** [Последний релиз — Windows 11 Pro 26H2 Dec v4](https://github.com/LaGGer1618/Windows-to-people/releases/latest)
+
+> Цельный ISO-образ занимает **6.36 ГБ** (выше лимита 2 ГБ на один файл в GitHub Releases), поэтому образ выложен на Google Диск одним файлом. Перед записью на флешку рекомендуется сверить контрольную сумму `SHA-256`.
 
 ---
 
@@ -114,6 +116,12 @@ Get-FileHash ".\Windows 11 Pro 26H2 Dec v4.iso" -Algorithm SHA256
 ```
 
 ---
+
+## Связь с автором и вопросы
+
+Если возникли вопросы по сборке, установке, драйверам или настройке — задать их лично мне можно в Telegram-канале:
+
+- **Telegram:** [t.me/budni_goresborshika](https://t.me/budni_goresborshika) (`@budni_goresborshika`)
 
 ## История изменений
 
